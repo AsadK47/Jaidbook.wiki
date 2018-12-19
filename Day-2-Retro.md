@@ -1,0 +1,1 @@
+Since half of the team members had fallen ill, Ijeoma and Asad had a quick retro where we agreed we would finish UD part of the CRUD application by day 3.
