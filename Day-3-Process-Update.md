@@ -1,4 +1,4 @@
-
+![](assets/Day-3-Process-Update-51e49f1e.png)
 
 As you can see from the image above, we took to Trello quite well and have frequently updated our process in terms of handling a task. Initially we couldn't estimate the tasks very well but as we carried out more and more tasks, we got a better feel of it and it has been successful to tick off the tasks we do on the board.
 
