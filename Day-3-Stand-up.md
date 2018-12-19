@@ -1,0 +1,1 @@
+A quick standup to say the least which encompassed reiterating that Ijeoma and Asad finish the basic CRUD functionality while Darryl and Jackie finish the authentication and sign in aspect of the application by the end of today!
