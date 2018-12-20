@@ -1,1 +1,0 @@
-Unfortunately we are running into an error that has now seem to cropped up on Jackie's and Darryl's computer. The database seems to be missing the email line from the posts table. We are currently working to fix this
