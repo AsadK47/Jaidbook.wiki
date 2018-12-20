@@ -1,0 +1,1 @@
+We had great success today as we painfully switched from SQLite to Postgresql. This was because you are unable to deploy to Heroku if you are still using SQLite. Next stop, deployment!
